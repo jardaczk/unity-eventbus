@@ -1,7 +1,7 @@
 {
   "name": "eu.demondragon.eventbus",
   "version": "1.0.0",
-  "displayName": "EventBus System",
+  "displayName": "Demondragon EventBus",
   "description": "Lightweight type-safe event bus for Unity with object pooling, automatic dead-handler cleanup, and runtime diagnostics.",
   "unity": "2021.3",
   "unityRelease": "0f1",
