@@ -21,13 +21,13 @@ In the target project open `Packages/manifest.json` and add:
 Push this repository to GitHub (or any git host), then add the package via **Window → Package Manager → + → Add package from git URL…**:
 
 ```
-https://github.com/jardaczk/HRTest.git?path=Packages/eu.demondragon.eventbus
+https://github.com/jardaczk/unity-eventbus.git
 ```
 
 To pin a specific version use a tag:
 
 ```
-https://github.com/jardaczk/HRTest.git?path=Packages/eu.demondragon.eventbus#v1.0.0
+https://github.com/jardaczk/unity-eventbus.git#v1.0.2
 ```
 
 ---
@@ -108,13 +108,13 @@ In the target project open `Packages/manifest.json` and add:
 Push this repository to GitHub (or any git host), then add the package via **Window → Package Manager → + → Add package from git URL…**:
 
 ```
-https://github.com/jardaczk/HRTest.git?path=Packages/eu.demondragon.eventbus
+https://github.com/jardaczk/unity-eventbus.git
 ```
 
 To pin a specific version use a tag:
 
 ```
-https://github.com/jardaczk/HRTest.git?path=Packages/eu.demondragon.eventbus#v1.0.0
+https://github.com/jardaczk/unity-eventbus.git#v1.0.2
 ```
 
 ---

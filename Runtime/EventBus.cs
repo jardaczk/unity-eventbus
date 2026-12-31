@@ -173,7 +173,10 @@ namespace DemonDragon.EventBus
 
         private void ValidateMainThread()
         {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+            // Editor and development builds only (DEVELOPMENT_BUILD is deprecated since Unity 6.7).
+            if (!Debug.isDebugBuild)
+                return;
+
             if (System.Threading.Thread.CurrentThread.ManagedThreadId != _mainThreadId)
             {
 #if UNITY_EDITOR
@@ -182,7 +185,6 @@ namespace DemonDragon.EventBus
                 Debug.LogError("[EventBus] EventBus methods must be called from the main thread!");
 #endif
             }
-#endif
         }
 
         /// <summary>
